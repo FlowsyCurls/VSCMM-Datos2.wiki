@@ -1,1 +1,1 @@
-![](https://imgur.com/hTREKqS)
+![VSCode Memory Manager](https://imgur.com/hTREKqS)
