@@ -1,0 +1,4 @@
+## Variables gráficas nulas.
+En el VSCode era necesario inicializar las variables string utilizadas en la interfaz antes de poder realizar acciones sobre ellas. Hubo mucha pérdida de tiempo encontrando un error de porqué la información simplemente no se mostraba, no tiraba ningún error ni nada. Como se enviaba undefined no mostraba nada, pero aun así aparecía que existían, razón por la cual no se actualizaba la información.
+##VSPointer corrupción de memoria del dato##
+Este bug no se pudo solucionar, ni descubrir la razón exacta de qué lo ocasionaba, sucede que ocasionalmente cuando se corre el programa, dependiendo de la cantidad de VSPtr creados y los cambios de referencias, se cambiaba el valor de memoria del dato señalado, y se corrompía.
