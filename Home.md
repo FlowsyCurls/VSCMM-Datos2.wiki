@@ -3,7 +3,7 @@
 
 
 
-                                   Area Académica de Ingeniería en Computadores
+                                   Área Académica de Ingeniería en Computadores
 
 
 
